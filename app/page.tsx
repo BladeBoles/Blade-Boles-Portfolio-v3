@@ -24,7 +24,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
-              Full stack developer with 5+ years building production applications. Currently shipping Next.js + Supabase projects.
+              Full stack developer with 5+ years of experience building production applications. Currently shipping Next.js + Supabase projects.
             </p>
             <div className="flex gap-4 justify-center pt-4">
               <a
@@ -151,7 +151,7 @@ export default function Home() {
           <div className="max-w-4xl mx-auto text-center w-full">
             <h2 className="text-3xl md:text-4xl font-bold mb-8">Get In Touch</h2>
             <p className="text-lg text-muted-foreground mb-12 max-w-2xl mx-auto">
-              I'm always interested in hearing about new opportunities and collaborations.
+              I'm always interested in hearing about new opportunities.
               Feel free to reach out!
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
